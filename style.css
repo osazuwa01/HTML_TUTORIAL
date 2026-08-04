@@ -25,12 +25,18 @@ header {
     justify-content: center;
 }
 
+
 h1 {
-    font-size: 72px;
+    font-size: 36px;
 }
 .subheader {
-    font-size: 36px;
-    margin: 16px 0 24px 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+p {
+    margin-bottom: 16px;
+    line-height: 1.5;
 }
 
 button {
@@ -40,20 +46,26 @@ button {
     padding: 8px 16px;
     font-size: 24px;
     cursor: pointer;
+    font-size: 18px;
 }
 
 a {
     color: black;
     font-size: 24px;
-    font-weight: 300;
+    font-weight: bold;
 }
 
 .logo {
-    width: 200px;
+    width: 300px;
 }
 
 ul {
     display: flex;
+}
+
+.topbutton {
+    display: block;
+    margin: 0 auto;
 }
 
 li {
@@ -68,6 +80,14 @@ li {
     display: flex;
     align-items: center;
     justify-content: center;
+    text-align: center;
+}
+
+#about,
+#discord,
+#contact 
+footer{
+    padding: 48px 0;
 }
 
 /* 
@@ -77,20 +97,38 @@ ABOUT
  */
 
  #about {
-    padding: 48px 0;
     background-color: #f8ffdc;
  }
 
- h2 {
-    font-size: 48px;
+h2 {
+    font-size: 36px;
     text-align: center;
     margin-bottom: 24px;
- }
+}
 
  .section__description {
+    max-width: 1200px;
+    width: 100%;
     display: flex;
     align-items: center;
     gap: 48px;
+ }
+
+ .section__description--wrapper {
+    width: 50%;
+    height: auto;
+ }
+
+ .about__img--wrapper {
+    width: 50%;
+    height: auto;
+ }
+
+ .about__img--wrapper img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
  }
 
  /* 
@@ -102,12 +140,148 @@ DISCORD
  */
 
  #discord {
-    padding: 48px 0;
-    background-color: #cedeff
+    background-color: #cefeff;
  }
 
- h2 {
-    font-size: 48px;
-    text-align: center;
-    margin-bottom: 24px;
+ .row--reverse {
+    margin: 0 ;
+    justify-content: center;
+    font-size: 36px;
  }
+
+ .section__description {
+    max-width: 1200px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+ }
+
+ .section__description--wrapper {
+    width: 80%;
+    height: auto;
+    font-size: 18px;
+ }
+
+ /* 
+
+CONTACT
+
+ */
+
+    #contact {
+        background-color: #dce9ff;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        width: 100%;
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 6px 16px;
+    }
+
+    input, textarea {
+        padding: 8px;
+        font-size: 16px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        margin-bottom: 16px;
+    }
+
+    
+
+ /* 
+
+FOOTER
+
+ */
+
+    footer {
+        background-color: #aaf5ff ;
+        padding: 24px;
+        text-align: center;
+        font-weight: bold;
+    }
+
+    .footer__logo {
+        width: 300px;
+        margin-bottom: 16px;
+    }
+
+    .footer__links {
+        display: flex;
+        justify-content: center;
+        gap: 16px;
+        margin-bottom: 16px;
+    }
+
+    .footer__link {
+        text-decoration: none;
+        color: black;
+        font-size: 18px;
+        font-weight: bold;
+        text-decoration: underline;
+    }
+
+    /* SMALL PHONE, TABLET, LARGE SMARTPHONES */
+    @media (max-width: 768px) {
+        .row {
+            flex-direction: column;
+        }
+
+        header figure {
+            width: 100%;
+        }
+
+        header figure img {
+            width: 100%;
+            height: auto;
+            max-width: 400px;
+        }
+    
+        .home__description {
+            margin-bottom: 24px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 24px;
+        }
+
+        .subheader {
+            text-align: center;
+            font-size: 16px;
+        }
+        
+        ul {
+            display: none;
+        }
+
+        .section__description {
+            flex-direction: column;
+        }
+
+        .section__description--wrapper {
+            max-width: 700%;
+            margin: 0 auto;
+        }
+
+        #discord.section__description {
+            flex-direction: column-reverse;   
+        }
+
+        footer {
+            padding: 48px 24px;
+        }
+
+        .footer__logo {
+            max-width: 360px;
+            height: auto;
+        }
+
+    }
